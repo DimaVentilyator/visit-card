@@ -363,24 +363,7 @@ h1 {
   font-size: 0.95rem;
 }
 
-/* ===== FOOTER & CONTACTS ===== */
-.site-footer {
-  border-top: 1px solid rgba(148, 163, 184, 0.14);
-  padding: 3rem 0 2rem;
-  color: var(--muted);
-  font-size: 0.9rem;
-}
-
-.contacts-panel {
-  margin-bottom: 1.5rem;
-}
-
-.footer-title {
-  font-size: clamp(1.4rem, 3vw, 1.8rem);
-  margin-bottom: 0.5rem;
-  color: var(--text);
-}
-
+/* ===== CONTACTS ===== */
 .contacts-lead {
   margin: 0 0 1.2rem;
   color: var(--muted);
@@ -429,15 +412,22 @@ h1 {
   color: var(--cyan);
 }
 
-.footer-bottom {
+/* ===== FOOTER ===== */
+.site-footer {
+  border-top: 1px solid rgba(148, 163, 184, 0.14);
+  padding: 1.5rem 0 2rem;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.footer-inner {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-between;
   gap: 0.5rem;
-  padding-top: 0.5rem;
 }
 
-.footer-bottom p {
+.footer-inner p {
   margin: 0;
 }
 
@@ -510,9 +500,5 @@ a:focus-visible,
 
   .contact-label {
     min-width: 0;
-  }
-
-  .footer-bottom {
-    flex-direction: column;
   }
 }
